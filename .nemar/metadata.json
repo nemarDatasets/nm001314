@@ -1,9 +1,44 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Awareness of Action - EEG Dataset",
+  "description": "Raw continuous 256-channel high-density scalp EEG recordings (164 recordings, about 157 hours) from 57 participants in the Awareness of Action study. Participants played a modified Rush Hour sliding-block puzzle while performing a concurrent video-memorization distractor task. Periodic probes asked whether they were aware or unaware of their preceding move. Data were converted to BIDS BrainVision format from the original Yale Dataverse deposit.",
+  "methods_description": "EEG was recorded with a 256-channel EGI HydroCel Geodesic Sensor Net at 1,000 Hz, with vertex reference. Original EGI Simple Binary recordings were read with MNE-Python and written losslessly to BrainVision format. TTL event markers (mouse click, spacebar confirm, board change, quiz answer) were extracted into events files. Photodiode-tested timing offsets differ by recording room.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Jin, David": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "high-density EEG"
+    },
+    {
+      "term": "Awareness",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "awareness of action"
+    },
+    {
+      "term": "puzzle game"
+    },
+    {
+      "term": "distractor task"
+    },
+    {
+      "term": "consciousness"
+    },
+    {
+      "term": "Rush Hour"
+    },
+    {
+      "term": "256-channel EGI"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.60600/YU/EZOCCC",
@@ -26,14 +61,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Awareness of Action - EEG Dataset",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "416 GB (330 files)"
   ],
@@ -44,33 +76,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "This dataset contains 164 raw continuous 256-channel high-density scalp EEG recordings (about 157 hours) from 57 participants, collected over two sessions in the Awareness of Action study. Participants played a modified sliding-block puzzle game (Rush Hour) while performing a concurrent video-memorization distractor task. Periodic probes asked whether they were aware or unaware of their preceding move. The data were converted to BIDS BrainVision format from the original Yale Dataverse deposit.",
-  "methods_description": "Recordings used a 256-channel EGI HydroCel Geodesic Sensor Net sampled at 1,000 Hz with a vertex reference. Original EGI Simple Binary files were converted losslessly to BIDS BrainVision format with MNE-Python. TTL event markers for mouse clicks, spacebar confirmations, board changes and quiz answers were extracted into events files. Photodiode testing showed room-dependent TTL latency offsets.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "high-density EEG"
-    },
-    {
-      "term": "Awareness",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001364"
-    },
-    {
-      "term": "action awareness"
-    },
-    {
-      "term": "Problem Solving",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D011340"
-    },
-    {
-      "term": "Rush Hour puzzle game"
-    }
-  ],
-  "source_hash": "fc4b4c1597add887669aa9c86970e1d56572639578b6dc099d42593940985c51"
+  "source_hash": "58ad67eb6735e66c00f4d6c6a556020fa21f7d97c357bde593b2cc08163aa75e"
 }
