@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jin, David": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.60600/YU/EZOCCC",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1093/pnasnexus/pgag220",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001314",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001314",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Awareness of Action - EEG Dataset",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "416 GB (330 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "This dataset contains 164 raw continuous 256-channel high-density scalp EEG recordings (about 157 hours) from 57 participants, collected over two sessions in the Awareness of Action study. Participants played a modified sliding-block puzzle game (Rush Hour) while performing a concurrent video-memorization distractor task. Periodic probes asked whether they were aware or unaware of their preceding move. The data were converted to BIDS BrainVision format from the original Yale Dataverse deposit.",
+  "methods_description": "Recordings used a 256-channel EGI HydroCel Geodesic Sensor Net sampled at 1,000 Hz with a vertex reference. Original EGI Simple Binary files were converted losslessly to BIDS BrainVision format with MNE-Python. TTL event markers for mouse clicks, spacebar confirmations, board changes and quiz answers were extracted into events files. Photodiode testing showed room-dependent TTL latency offsets.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "high-density EEG"
+    },
+    {
+      "term": "Awareness",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001364"
+    },
+    {
+      "term": "action awareness"
+    },
+    {
+      "term": "Problem Solving",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D011340"
+    },
+    {
+      "term": "Rush Hour puzzle game"
+    }
+  ],
+  "source_hash": "fc4b4c1597add887669aa9c86970e1d56572639578b6dc099d42593940985c51"
+}
