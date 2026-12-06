@@ -1,0 +1,28 @@
+{
+  "trial_type": {
+    "Description": "TTL hardware event marker extracted from the EGI Simple Binary (.raw) event channels as documented in Yale Dataverse doi:10.60600/YU/EZOCCC.",
+    "Levels": {
+      "D240": "Upstream EGI event marker D240",
+      "D241": "Upstream EGI event marker D241",
+      "D242": "Upstream EGI event marker D242",
+      "D244": "Upstream EGI event marker D244",
+      "D248": "Upstream EGI event marker D248",
+      "D254": "Upstream EGI event marker D254",
+      "D255": "Upstream EGI event marker D255",
+      "DI11": "Upstream EGI event marker DI11",
+      "DI13": "Upstream EGI event marker DI13",
+      "DI14": "Upstream EGI event marker DI14",
+      "DI15": "Upstream EGI event marker DI15",
+      "DIN1": "Quiz answer selection (TTL pulse)",
+      "DIN2": "Board change, e.g., board disappearance or quiz screen advance (TTL pulse)",
+      "DIN3": "Spacebar confirm (TTL pulse; see README for photodiode room-timing offsets)",
+      "DIN4": "Mouse Click (TTL pulse; see README for photodiode room-timing offsets)",
+      "DIN7": "Upstream EGI event marker DIN7",
+      "Fac2": "Board change, e.g., board disappearance or quiz screen advance (TTL pulse)",
+      "Pre8": "Mouse Click (TTL pulse; see README for photodiode room-timing offsets)",
+      "Que4": "Spacebar confirm (TTL pulse; see README for photodiode room-timing offsets)",
+      "Trl1": "Quiz answer selection (TTL pulse)",
+      "net": "Upstream EGI event marker net"
+    }
+  }
+}

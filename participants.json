@@ -1,0 +1,21 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant identifier"
+  },
+  "source_id": {
+    "Description": "Original numeric participant directory ID in Yale Dataverse doi:10.60600/YU/EZOCCC"
+  },
+  "n_sessions": {
+    "Description": "Number of recording sessions (Day2 and/or Day3) present for this participant"
+  },
+  "n_runs": {
+    "Description": "Total number of continuous EEG recording runs present for this participant"
+  },
+  "total_duration_s": {
+    "Description": "Total recorded EEG duration across all runs for this participant",
+    "Units": "s"
+  },
+  "total_events": {
+    "Description": "Total number of TTL event markers across all runs for this participant"
+  }
+}

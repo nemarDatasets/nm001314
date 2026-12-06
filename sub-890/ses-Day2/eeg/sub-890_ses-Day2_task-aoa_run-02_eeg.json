@@ -1,0 +1,19 @@
+{
+  "TaskName": "aoa",
+  "TaskDescription": "Awareness of Action (AoA) sliding-block puzzle game (modified Rush Hour) with concurrent video-memorization distractor task and periodic awareness probes (Jin et al., 2026, PNAS Nexus).",
+  "Manufacturer": "Electrical Geodesics, Inc. (EGI)",
+  "ManufacturersModelName": "HydroCel Geodesic Sensor Net 256-channel",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 60,
+  "EEGReference": "Cz (vertex reference channel E257)",
+  "EEGChannelCount": 257,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "RecordingDuration": 2472.86,
+  "RecordingType": "continuous",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a"
+}

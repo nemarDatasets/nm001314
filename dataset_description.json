@@ -1,0 +1,26 @@
+{
+  "Name": "Awareness of Action - EEG Dataset",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Jin, David"
+  ],
+  "Acknowledgements": "Original raw 256-channel EGI high-density scalp EEG recordings deposited by David Jin (Blumenfeld Lab, Yale University) on Yale Dataverse (doi:10.60600/YU/EZOCCC, Version 1.0) supporting Jin et al. (2026), PNAS Nexus (doi:10.1093/pnasnexus/pgag220). Converted to BIDS BrainVision format for NEMAR archiving.",
+  "HowToAcknowledge": "Please cite the Yale Dataverse dataset (Jin, David, 2026, Awareness of Action - EEG Dataset, Yale Dataverse, V1, doi:10.60600/YU/EZOCCC) and the associated publication: Jin, D. S., et al. (2026). Neural mechanisms of awareness of action. PNAS Nexus, pgag220. https://doi.org/10.1093/pnasnexus/pgag220.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.60600/YU/EZOCCC",
+    "https://doi.org/10.1093/pnasnexus/pgag220"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.60600/YU/EZOCCC",
+      "URL": "https://doi.org/10.60600/YU/EZOCCC",
+      "Version": "1.0"
+    }
+  ],
+  "EthicsApprovals": [
+    "Study activities were preapproved by the Yale University Institutional Review Board, and informed consent was obtained from all participants."
+  ],
+  "Version": "1.0.0"
+}
